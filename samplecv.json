@@ -1,0 +1,14 @@
+{
+  "first_name": "Teymur",
+  "last_name": "Babayev",
+  "email": "me@tymbb.com",
+  "phone": "+44 7xxx xxxx",
+  "linkedin": "https://www.linkedin.com/in/teymur--babayev",
+  "summary": "Engineer and programmer with experience in C/C++, Python, web development, and embedded systems. Focused on building reliable software and learning systems at scale.",
+  "skills": ["C++", "Python", "React", "Linux", "Embedded systems"],
+  "experience": [
+    "Personal projects: custom Linux terminal in Rust; financial tracker web app",
+    "Contributed to school engineering projects and research"
+  ]
+}
+
